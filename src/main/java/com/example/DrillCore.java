@@ -39,7 +39,7 @@ public final class DrillCore {
 	// Metal blocks the parts turn into (taken from Blocks, since block items are not all in Items)
 	private static final Item[] GROUP_ITEMS = {
 		Blocks.DIAMOND_BLOCK.asItem(), Blocks.IRON_BLOCK.asItem(), Blocks.POLISHED_DEEPSLATE.asItem(),
-		Blocks.YELLOW_CONCRETE.asItem(), Blocks.NETHERITE_BLOCK.asItem()
+		BuiltInRegistries.BLOCK.getValue(Identifier.withDefaultNamespace("yellow_concrete")).asItem(), Blocks.NETHERITE_BLOCK.asItem()
 	};
 
 	private final ServerLevel level;
