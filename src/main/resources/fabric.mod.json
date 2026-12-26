@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "drill-remote",
+	"version": "${version}",
+	"name": "Drill Remote",
+	"description": "A remote that calls a huge drill from the ground: it builds itself, spins, digs to level 0 and explodes.",
+	"authors": ["You"],
+	"license": "CC0-1.0",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["com.example.ExampleMod"]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
